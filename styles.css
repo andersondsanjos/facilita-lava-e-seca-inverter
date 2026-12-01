@@ -22,7 +22,7 @@
 @media(max-width:480px){.feature-icons{grid-template-columns:repeat(2,1fr)}.feature-icons article:last-child{grid-column:span 2}.carousel-track img{width:210px;height:305px}}
 /* Revisão de acabamento: contraste, profundidade e leitura das ofertas. */
 body .lock-icon{width:20px;height:20px;vertical-align:-4px;margin-right:6px;fill:#f3c74c;stroke:#172238;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
-body .hero h1 span{color:#f3c74c;white-space:nowrap}
+body .hero h1 span{color:#f3c74c}
 body .hero h1{font-size:clamp(1.8rem,3.5vw,2.75rem)}
 body .hero-list li:before{color:#20c997;font-size:1.12em}
 body .button-primary,body .checkout{background:linear-gradient(180deg,#20b991 0%,#07856f 55%,#056553 100%);color:#fff;border-color:#034d40;box-shadow:0 7px 0 #034d40,0 14px 24px rgba(0,0,0,.3)}
